@@ -83,3 +83,8 @@ end)
 
 
 ```
+
+<img width="715" height="592" alt="image" src="https://github.com/user-attachments/assets/28370dbc-0548-41ce-a465-58b9b91855a6" />
+
+
+Searching will trigger and animation, a sound and a particle system.
